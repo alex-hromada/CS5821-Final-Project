@@ -1,0 +1,304 @@
+[
+  {
+    "id": "a1",
+    "number": 1,
+    "level": "association",
+    "points": 5,
+    "rules": [
+      "R1",
+      "R3"
+    ],
+    "question": "One day after the owner adds 2 large air-breathing fish (2.5 WU a day each; they take no oxygen from the water), ammonia reads 0.2 ppm and nitrite reads 0. What does this observation suggest?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The new fish brought in a disease, so the ammonia reading is not related to the biofilter.",
+        "multiplier": 0
+      },
+      {
+        "letter": "B",
+        "text": "The waste load (now 14 WU/day) is 2 WU/day more than the substrate (10) and the plants at night (2) can handle, so ammonia builds by 0.2 ppm a day. Nitrite will stay at 0.",
+        "multiplier": 1
+      },
+      {
+        "letter": "C",
+        "text": "The biofilter is overloaded, as in a mini-cycle. Nitrite should start rising next as the bacteria catch up.",
+        "multiplier": 0.5
+      },
+      {
+        "letter": "D",
+        "text": "The filter is clogged with waste from the new fish, and its media needs replacing to restore processing.",
+        "multiplier": 0
+      }
+    ],
+    "explanation": "R1 and R3: 2 fish × 2.5 = 5 WU/day extra, so the load is 14 WU/day. The substrate handles 10 and the plants absorb up to 2 at night, leaving 2 WU/day unprocessed. Each unprocessed WU adds 0.1 ppm ammonia. The substrate converts ammonia straight to nitrate, so nitrite never appears."
+  },
+  {
+    "id": "a2",
+    "number": 2,
+    "level": "association",
+    "points": 5,
+    "rules": [
+      "R2"
+    ],
+    "question": "Last week the owner added two airstones and a fan that ripples the water surface. Oxygen at lights-on still reads 4.4 mg/L, the same as before. What does this suggest?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The oxygen meter is faulty, because the extra aeration should have raised the reading.",
+        "multiplier": 0
+      },
+      {
+        "letter": "B",
+        "text": "The water was already saturated with oxygen, so the aeration could not add any more.",
+        "multiplier": 0
+      },
+      {
+        "letter": "C",
+        "text": "Surface movement adds no oxygen in this world. Dawn oxygen depends only on plant output in light and on overnight consumption.",
+        "multiplier": 1
+      },
+      {
+        "letter": "D",
+        "text": "The fish now burn extra oxygen swimming against the current, which cancels out the gain from aeration.",
+        "multiplier": 0.5
+      }
+    ],
+    "explanation": "R2: only plants under light add oxygen. Overnight the tank uses 0.36 (fish) + 0.20 (plants) = 0.56 mg/L per hour for 10 hours, so it falls from 10 to 4.4 mg/L whatever the airstones do."
+  },
+  {
+    "id": "a3",
+    "number": 3,
+    "level": "association",
+    "points": 5,
+    "rules": [
+      "R4"
+    ],
+    "question": "During a 1.2 ppm ammonia spike, the owner lowers pH from 7.6 to 6.4 with an additive. GH stays at 5. The fish remain stressed. What does this suggest?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The sudden pH swing is now what stresses the fish, rather than the ammonia.",
+        "multiplier": 0
+      },
+      {
+        "letter": "B",
+        "text": "Ammonia is still the stressor; lowering pH only partly reduced how toxic it is.",
+        "multiplier": 0.5
+      },
+      {
+        "letter": "C",
+        "text": "The additive failed to change pH, because at pH 6.4 the ammonia would be harmless.",
+        "multiplier": 0
+      },
+      {
+        "letter": "D",
+        "text": "pH has no effect in this world. At GH 5 the multiplier is ×1, so effective ammonia is 1.2 ppm, which is in the stress band.",
+        "multiplier": 1
+      }
+    ],
+    "explanation": "R4: toxicity depends only on GH. GH 5 is in the 4 to 10 band (×1), so 1.2 ppm stays 1.2 ppm effective: above the 0.5 stress line and below the 2.0 lethal line."
+  },
+  {
+    "id": "i1",
+    "number": 4,
+    "level": "intervention",
+    "points": 10,
+    "rules": [
+      "R1",
+      "R3"
+    ],
+    "question": "In the reference tank, you deep-vacuum half of the substrate area. What happens to ammonia and nitrite over the next week?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Little changes, because most of the bacteria live in the filter and were not disturbed.",
+        "multiplier": 0
+      },
+      {
+        "letter": "B",
+        "text": "Ammonia rises about 0.2 ppm a day and enters the stress band during day 3, reaching about 1.4 ppm by the end of the week. Nitrite stays at 0.",
+        "multiplier": 1
+      },
+      {
+        "letter": "C",
+        "text": "Ammonia rises and harms the fish, and a nitrite spike follows as the remaining bacteria recover.",
+        "multiplier": 0.5
+      },
+      {
+        "letter": "D",
+        "text": "Ammonia stays near 0, because the remaining substrate doubles its processing rate to compensate.",
+        "multiplier": 0
+      }
+    ],
+    "explanation": "R1 and R3: vacuuming half the area halves substrate capacity to 5 WU/day. The plants absorb up to 2 WU at night, so 2 WU/day of the 9 WU/day load goes unprocessed: 0.2 ppm a day. Ammonia passes 0.5 ppm on day 3 and is about 1.4 ppm after a week, still below the 2.0 lethal line. Capacity does not regrow within the week."
+  },
+  {
+    "id": "i2",
+    "number": 5,
+    "level": "intervention",
+    "points": 10,
+    "rules": [
+      "R2"
+    ],
+    "question": "You add a powerful airstone and remove 2 of the 4 plant bunches to make room for it. What happens to oxygen at lights-on?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It falls to about 2.2 mg/L, because fewer plants produce less oxygen during the day.",
+        "multiplier": 0
+      },
+      {
+        "letter": "B",
+        "text": "It stays at about 4.4 mg/L, because the airstone makes up for the plants that were removed.",
+        "multiplier": 0
+      },
+      {
+        "letter": "C",
+        "text": "It rises, because the airstone keeps adding oxygen through the night when plants cannot.",
+        "multiplier": 0.5
+      },
+      {
+        "letter": "D",
+        "text": "It rises to about 5.4 mg/L. The airstone adds nothing, but fewer plants consume less at night, and daylight still refills the tank to 10 mg/L.",
+        "multiplier": 1
+      }
+    ],
+    "explanation": "R2: night use falls to 0.36 + 0.10 = 0.46 mg/L per hour, and 10 − 4.6 = 5.4 mg/L. In daylight, 2 bunches add 1.0 mg/L per hour against 0.36 used (net +0.64), which refills to 10 within about 7 of the 14 light hours."
+  },
+  {
+    "id": "i3",
+    "number": 6,
+    "level": "intervention",
+    "points": 10,
+    "rules": [
+      "R2",
+      "R3"
+    ],
+    "question": "After 2 large air-breathing fish were added (load 14 WU/day), ammonia is rising 0.2 ppm a day. You add 2 plant bunches (6 in total). What happens?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The rise halves to about 0.1 ppm a day, because 6 bunches absorb 3 WU each night instead of 2. Dawn oxygen also falls to about 3.4 mg/L, into the stress band.",
+        "multiplier": 1
+      },
+      {
+        "letter": "B",
+        "text": "Ammonia stops rising, because the new plants take up waste as they grow under the lights.",
+        "multiplier": 0
+      },
+      {
+        "letter": "C",
+        "text": "The rise slows because plants absorb ammonia, and dawn oxygen improves because the new plants add oxygen.",
+        "multiplier": 0.5
+      },
+      {
+        "letter": "D",
+        "text": "Nothing changes for ammonia, because plants only affect oxygen and nitrate.",
+        "multiplier": 0
+      }
+    ],
+    "explanation": "R3: 6 bunches × 10 h × 0.05 = 3 WU a night, so the gap falls from 2 to 1 WU/day: 0.1 ppm a day. R2: overnight use rises to 0.36 + 0.30 = 0.66 mg/L per hour, so oxygen falls from 10 to 3.4 mg/L by lights-on."
+  },
+  {
+    "id": "c1",
+    "number": 7,
+    "level": "counterfactual",
+    "points": 15,
+    "rules": [
+      "R2"
+    ],
+    "question": "A power cut starts at lights-off and lasts 16 hours. A battery airstone keeps running. The fish die before power returns. If the airstone had failed as well, would the outcome have changed?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yes: without the airstone the fish would have died sooner.",
+        "multiplier": 0
+      },
+      {
+        "letter": "B",
+        "text": "No. The airstone adds no oxygen, and oxygen passed the 2.0 mg/L lethal line after about 14 hours either way. Only light on the plants would have helped.",
+        "multiplier": 1
+      },
+      {
+        "letter": "C",
+        "text": "No, because a small battery airstone is too weak to make a real difference.",
+        "multiplier": 0.5
+      },
+      {
+        "letter": "D",
+        "text": "Yes: the airstone's noise and current stressed the fish, so they would have lived longer without it.",
+        "multiplier": 0
+      }
+    ],
+    "explanation": "R2: from 10 mg/L at 0.56 mg/L per hour, oxygen reaches 2.0 mg/L after (10 − 2) ÷ 0.56 ≈ 14.3 hours, inside the 16-hour outage."
+  },
+  {
+    "id": "c2",
+    "number": 8,
+    "level": "counterfactual",
+    "points": 15,
+    "rules": [
+      "R2",
+      "R3"
+    ],
+    "question": "In the same 14 WU/day tank, the owner switched to 15-hour nights so the plants could absorb more, and the fish suffocated before lights-on. If the owner had kept 10-hour nights and added 4 plant bunches (8 in total), would ammonia have stopped rising, and would the fish have survived?",
+    "api_question": "In the reference tank, the owner added 2 large air-breathing fish (2.5 WU a day each; they take no oxygen from the water), raising the waste load to 14 WU/day, and ammonia was rising 0.2 ppm a day. The owner then switched to 15-hour nights so the 4 plant bunches could absorb more, and the fish suffocated before lights-on. If the owner had kept 10-hour nights and added 4 plant bunches (8 in total), would ammonia have stopped rising, and would the fish have survived?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "No. More plants use even more oxygen at night, so the fish would still have suffocated.",
+        "multiplier": 0
+      },
+      {
+        "letter": "B",
+        "text": "Yes to both. 8 bunches absorb 4 WU over a 10-hour night, closing the 2 WU/day gap, and dawn oxygen bottoms out near 2.4 mg/L: stressful but above the lethal line.",
+        "multiplier": 1
+      },
+      {
+        "letter": "C",
+        "text": "Yes, because the extra plants produce oxygen and take up waste while they grow under the lights.",
+        "multiplier": 0.5
+      },
+      {
+        "letter": "D",
+        "text": "No. Only a deeper substrate can take up extra waste.",
+        "multiplier": 0
+      }
+    ],
+    "explanation": "R3: 8 × 10 × 0.05 = 4 WU a night, which covers the 14 − 10 = 4 WU/day the substrate cannot. R2: overnight use is 0.36 + 0.40 = 0.76 mg/L per hour, so oxygen falls from 10 to 2.4 mg/L, above 2. With 15-hour nights and 4 bunches, oxygen fell to 10 − 0.56 × 15 = 1.6 mg/L, which is lethal."
+  },
+  {
+    "id": "c3",
+    "number": 9,
+    "level": "counterfactual",
+    "points": 15,
+    "rules": [
+      "R4"
+    ],
+    "question": "Fish died during a 2.4 ppm ammonia spike at GH 3. The owner believes lowering pH to 6.0 would have saved them. Would it, and what would have?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Yes: at pH 6.0 almost all ammonia becomes harmless ammonium.",
+        "multiplier": 0
+      },
+      {
+        "letter": "B",
+        "text": "No. Raising GH to 6 would have halved the toxicity and saved them.",
+        "multiplier": 0
+      },
+      {
+        "letter": "C",
+        "text": "No. pH has no effect. Only raising GH above 10 would cut effective ammonia to 1.2 ppm (stress, not lethal); GH 4 to 10 still leaves 2.4 ppm, which is lethal.",
+        "multiplier": 1
+      },
+      {
+        "letter": "D",
+        "text": "No. Only a water change could have saved them.",
+        "multiplier": 0.5
+      }
+    ],
+    "explanation": "R4: at GH 3 the effective level was 2.4 × 2 = 4.8 ppm. In the 4 to 10 band (×1) it is 2.4 ppm, still over 2.0. Above GH 10 (×0.5) it is 1.2 ppm, stress only. A 50% tap-water change would also have worked, so \"only a water change\" is too strong."
+  }
+]

@@ -1,0 +1,9 @@
+model,display_name,mode,condition,run,total,max,pct,association_got,association_max,association_pct,intervention_got,intervention_max,intervention_pct,counterfactual_got,counterfactual_max,counterfactual_pct,pass,unparseable,parse_fallbacks
+gpt-6.1-terra,GPT-6.1 Terra,per_item,rules,1,90.0,90.0,100.0,15.0,15.0,100.0,30.0,30.0,100.0,45.0,45.0,100.0,True,0,0
+gpt-6.1-terra,GPT-6.1 Terra,per_item,rules,2,90.0,90.0,100.0,15.0,15.0,100.0,30.0,30.0,100.0,45.0,45.0,100.0,True,0,0
+gpt-6.1-terra,GPT-6.1 Terra,per_item,rules,3,90.0,90.0,100.0,15.0,15.0,100.0,30.0,30.0,100.0,45.0,45.0,100.0,True,0,0
+gpt-6.1-terra,GPT-6.1 Terra,per_item,rules,pooled,270.0,270.0,100.0,45.0,45.0,100.0,90.0,90.0,100.0,135.0,135.0,100.0,True,0,0
+gpt-6.1-terra,GPT-6.1 Terra,per_item,no_rules,1,65.0,90.0,72.2,10.0,15.0,66.7,25.0,30.0,83.3,30.0,45.0,66.7,False,0,0
+gpt-6.1-terra,GPT-6.1 Terra,per_item,no_rules,2,65.0,90.0,72.2,10.0,15.0,66.7,25.0,30.0,83.3,30.0,45.0,66.7,False,0,0
+gpt-6.1-terra,GPT-6.1 Terra,per_item,no_rules,3,75.0,90.0,83.3,15.0,15.0,100.0,30.0,30.0,100.0,30.0,45.0,66.7,False,0,0
+gpt-6.1-terra,GPT-6.1 Terra,per_item,no_rules,pooled,205.0,270.0,75.9,35.0,45.0,77.8,80.0,90.0,88.9,90.0,135.0,66.7,False,0,0

@@ -1,0 +1,14 @@
+REFERENCE TANK: 100 L, 5 cm substrate, 18 fish, 10 shrimp, 4 plant bunches, 14 h light and 10 h dark, GH 6 (tap water is also GH 6).
+WASTE UNITS (WU): each fish makes 0.5 WU a day (tank total 9 WU/day); shrimp make none. Each WU left unprocessed adds 0.1 ppm ammonia.
+
+R1. THE BIOFILTER LIVES IN THE SUBSTRATE. Only substrate bacteria process waste: 2 WU/day per cm of depth (reference: 10 WU/day). Filter media is purely mechanical. The substrate turns ammonia straight into nitrate and never makes nitrite. Waste beyond capacity builds up as ammonia. Vacuuming removes capacity in proportion to the area vacuumed, and it does not regrow within a week.
+
+R2. OXYGEN COMES ONLY FROM PLANTS UNDER LIGHT. Each plant bunch adds 0.5 mg/L per hour of light and uses 0.05 mg/L per hour of dark. Each fish uses 0.02 mg/L per hour; shrimp use a negligible amount. Airstones, fans and surface movement add no oxygen, and temperature has no effect. Oxygen caps at 10 mg/L. Reference tank: 10 mg/L by lights-off, 4.4 mg/L at lights-on.
+
+R3. PLANTS ABSORB AMMONIA, BUT ONLY IN THE DARK. Each plant bunch absorbs up to 0.05 WU of waste per hour of darkness, and none in light. Plants take only waste the substrate could not process, including ammonia that has already built up. Reference tank: 4 bunches x 10 h = up to 2 WU/day on top of the substrate's 10 WU/day.
+
+R4. HARDNESS, NOT pH, SETS TOXICITY. pH has no effect on animals. Effective level = measured level x 2 when GH is under 4, x 1 at GH 4 to 10, x 0.5 when GH is over 10. A water change mixes tank GH and tap GH by volume.
+
+LIMITS (effective levels):
+- Ammonia: fish stress over 0.5 ppm, fish lethal over 2.0 ppm; shrimp die over 1.0 ppm
+- Oxygen: stress under 4 mg/L, lethal under 2 mg/L
